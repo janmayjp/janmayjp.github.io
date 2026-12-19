@@ -1,0 +1,5 @@
+<ul class="social" aria-label="Contact">
+  <li><a class="js-mail" href="#contact" data-u="{{ site.email | split: '@' | first }}" data-d="{{ site.email | split: '@' | last }}" aria-label="Email">{% include icon.html name="mail" %}<span class="social-label">email</span></a></li>
+  <li><a href="https://github.com/{{ site.github }}" rel="me" aria-label="GitHub">{% include icon.html name="github" %}<span class="social-label">github</span></a></li>
+  <li><a href="https://www.linkedin.com/in/{{ site.linkedin }}/" rel="me" aria-label="LinkedIn">{% include icon.html name="linkedin" %}<span class="social-label">linkedin</span></a></li>
+</ul>

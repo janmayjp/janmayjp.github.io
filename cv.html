@@ -1,0 +1,12 @@
+---
+layout: page
+title: CV
+description: Education, experience, projects, publications and skills.
+permalink: /cv/
+---
+<section class="block" aria-labelledby="cv-edu"><h2 class="block-title" id="cv-edu">Education</h2>{% include timeline.html items=site.data.education %}</section>
+<section class="block" aria-labelledby="cv-exp"><h2 class="block-title" id="cv-exp">Experience</h2>{% include timeline.html items=site.data.experience full=true %}</section>
+<section class="block" aria-labelledby="cv-proj"><h2 class="block-title" id="cv-proj">Projects</h2>{%- for p in site.data.projects -%}{% include project.html p=p full=true %}{%- endfor -%}</section>
+<section class="block" aria-labelledby="cv-pub"><h2 class="block-title" id="cv-pub">Publications</h2>{% include publications.html %}</section>
+<section class="block" aria-labelledby="cv-skills"><h2 class="block-title" id="cv-skills">Skills</h2>
+<dl class="skills">{% for s in site.data.skills %}<div><dt>{{ s.group }}</dt><dd>{{ s.items | join: " · " }}</dd></div>{% endfor %}</dl></section>

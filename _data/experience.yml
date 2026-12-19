@@ -1,0 +1,34 @@
+- org: IIT Gandhinagar
+  url: https://iitgn.ac.in
+  place: Gandhinagar, India
+  role: Research Intern
+  dates: Jan 2026 – Jul 2026
+  advisors:
+    - name: Dr. Manisha Padala
+      url: https://sites.google.com/view/manishapadala/home
+  summary: Reinforcement learning for robust in-context learning in LLMs.
+  points:
+    - Built 2 RL frameworks (multi-armed bandit and actor-critic) and 8+ sequential decision-making algorithms, including UCB and Thompson Sampling.
+    - Raised few-shot classification accuracy by up to 33% under severe label corruption with combinatorial UCB source selection.
+    - Ran 100+ experiments across 9 LLMs and 5 datasets on a Hugging Face pipeline.
+    - Traced a policy collapsing onto a single corrupted source and retuned it to beat random selection by 11.9 points.
+- org: IIT Gandhinagar, 5G Use Case Lab
+  url: https://iitgn.ac.in
+  place: Gandhinagar, India
+  role: Research Intern
+  dates: May 2025 – Jul 2025
+  advisors:
+    - name: Dr. Sameer Kulkarni
+      url: https://iitgn.ac.in/faculty/cse/fac-sameer
+  summary: Predictive maintenance for railway track from sensor signals.
+  points:
+    - Led an LSTM and 1D-CNN framework across 5 sensor types; 76% accuracy on ultrasonic and 75% on vibration data, F1 0.83.
+    - Generated 6,500 labelled synthetic samples with fault-signature injection and a k-Wave (MATLAB) ultrasonic simulation.
+- org: Arth Infosoft Pvt. Ltd
+  place: Ahmedabad, India
+  role: Software Developer Intern
+  dates: Feb 2024 – May 2024
+  summary: Built DentAIguide, a full-stack AI dental consultancy platform, from scratch.
+  points:
+    - Next.js, TypeScript and PostgreSQL, with Tailwind CSS, Clerk authentication and Vapi AI voice consultations.
+    - Shipped 4+ core modules — authentication, appointment scheduling, real-time slot validation and admin management.

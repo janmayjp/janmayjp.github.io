@@ -1,0 +1,19 @@
+<ol class="timeline">
+{%- for e in include.items -%}
+  <li>
+    <span class="tl-dates">{{ e.dates }}</span>
+    <div>
+      <h3 class="tl-title">{% if e.url %}<a href="{{ e.url }}">{{ e.org | default: e.school }}</a>{% else %}{{ e.org | default: e.school }}{% endif %}</h3>
+      <p class="tl-role">{{ e.role | default: e.degree }} · {{ e.place }}</p>
+      {%- if e.advisors %}<p class="tl-text tl-advisors">Advised by {% include advisors.html list=e.advisors %}</p>{% endif -%}
+      {%- if e.summary %}<p class="tl-text">{{ e.summary }}</p>{% endif -%}
+      {%- if e.courses -%}
+      <ul class="courses" aria-label="Coursework">
+        {%- for c in e.courses -%}<li><span class="course-code">{{ c.code }}</span> {{ c.name }}</li>{%- endfor -%}
+      </ul>
+      {%- endif -%}
+      {%- if include.full and e.points -%}<ul class="tl-points">{% for pt in e.points %}<li>{{ pt }}</li>{% endfor %}</ul>{%- endif -%}
+    </div>
+  </li>
+{%- endfor -%}
+</ol>

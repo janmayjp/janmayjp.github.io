@@ -1,0 +1,11 @@
+<ol class="pubs">
+{%- for pub in site.data.publications -%}
+  <li>
+    <span class="venue">{{ pub.venue | remove: "IEEE " }}<small>{{ pub.year }}</small></span>
+    <div>
+      <a class="pub-title" href="{{ pub.url }}">{{ pub.title }}</a>
+      <p class="pub-meta">{{ pub.venue }} {{ pub.year }} · IEEE Xplore</p>
+    </div>
+  </li>
+{%- endfor -%}
+</ol>

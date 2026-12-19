@@ -1,0 +1,8 @@
+- group: Languages
+  items: [Python, SQL, Java, JavaScript, TypeScript, C]
+- group: ML & LLMs
+  items: [PyTorch, Hugging Face, TensorFlow, LangGraph, LangChain, RAG, MCP, LoRA, DPO, A/B testing, scikit-learn, Pandas, NumPy]
+- group: Systems & cloud
+  items: [Docker, Kubernetes, CI/CD, Apache Spark, Kafka, Prometheus, Grafana, AWS, GCP]
+- group: Software
+  items: [FastAPI, Flask, PostgreSQL, Pinecone, REST APIs, Git]

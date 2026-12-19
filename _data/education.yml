@@ -1,0 +1,26 @@
+- school: Carnegie Mellon University
+  url: https://www.lti.cs.cmu.edu/
+  place: Pittsburgh, PA
+  degree: Master of Computational Data Science (MCDS), Language Technologies Institute (LTI), School of Computer Science
+  dates: Expected May 2028
+  courses:
+    - code: "11-631"
+      name: Data Science Seminar
+    - code: "11-637"
+      name: Foundations of Computational Data Science
+    - code: "10-601"
+      name: Introduction to Machine Learning
+    - code: "11-711"
+      name: Advanced Natural Language Processing
+    - code: "17-645 / 11-695"
+      name: Machine Learning in Production
+- school: Pandit Deendayal Energy University
+  url: https://pdeu.ac.in
+  place: Gandhinagar, India
+  degree: B.Tech in Computer Engineering
+  dates: May 2026
+  advisors:
+    - name: Dr. Pooja Shah
+      url: https://scholar.google.com/citations?user=1bi7cAMAAAAJ
+    - name: Dr. Archana Nigam
+      url: https://scholar.google.com/citations?user=EfUpj1kAAAAJ

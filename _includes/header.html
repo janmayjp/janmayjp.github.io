@@ -1,0 +1,19 @@
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap nav-row">
+    <a class="brand" href="{{ '/' | relative_url }}" {% if page.url == "/" %}aria-current="page"{% endif %}>{% if page.url == "/" %}JP{% else %}{{ site.first_name }} <b>{{ site.last_name }}</b>{% endif %}</a>
+    <nav aria-label="Main">
+      <ul class="nav">
+        {%- assign links = "about:/,projects:/projects/,news:/news/,cv:/cv/" | split: "," -%}
+        {%- for l in links -%}
+          {%- assign parts = l | split: ":" -%}
+          <li><a href="{{ parts[1] | relative_url }}" {% if page.url == parts[1] %}aria-current="page"{% endif %}>{{ parts[0] }}</a></li>
+        {%- endfor -%}
+      </ul>
+    </nav>
+    <button class="theme-btn" type="button" data-theme-toggle aria-label="Switch to dark theme">
+      <span class="theme-ico theme-ico--sun">{% include icon.html name="sun" %}</span>
+      <span class="theme-ico theme-ico--moon">{% include icon.html name="moon" %}</span>
+    </button>
+  </div>
+</header>

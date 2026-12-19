@@ -1,0 +1,20 @@
+{%- assign p = include.p -%}
+<article class="work" id="{{ p.id }}">
+  <header class="work-head">
+    {%- assign hl = include.level | default: 3 -%}<h{{ hl }} class="work-title">{{ p.title }}</h{{ hl }}>
+    <p class="work-meta">{{ p.where }} · {{ p.dates }}</p>
+  </header>
+  <p class="work-lede">{{ p.lede }}</p>
+  {%- if p.figures -%}
+  <dl class="readings">
+    {%- for f in p.figures -%}<div><dt>{{ f.label }}</dt><dd>{{ f.value }}</dd></div>{%- endfor -%}
+  </dl>
+  {%- endif -%}
+  {%- if include.full -%}
+  <ul class="work-points">{% for pt in p.points %}<li>{{ pt }}</li>{% endfor %}</ul>
+  {%- endif -%}
+  <p class="work-foot">
+    {%- if include.full -%}<span class="stack">{{ p.stack | join: " · " }}</span>{%- endif -%}
+    {%- for l in p.links -%}<a class="work-link" href="{{ l.url }}">{{ l.label }}{% include icon.html name="arrow" %}</a>{%- endfor -%}
+  </p>
+</article>

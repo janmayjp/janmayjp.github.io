@@ -1,0 +1,38 @@
+# Site settings — edit these first
+title: Janmay Panchal
+first_name: Janmay
+last_name: Panchal
+description: >-
+  Janmay Panchal is an ML engineer and MCDS student in the Language Technologies
+  Institute (LTI) at Carnegie Mellon University.
+role: ML engineer · LLM researcher · MCDS student
+affiliation: Language Technologies Institute (LTI), Carnegie Mellon University
+affiliation_url: https://www.lti.cs.cmu.edu/
+url: "https://janmayjp.github.io"
+baseurl: ""
+lang: en
+
+# Leave empty until assets/img/prof_pic.jpg exists, then set: prof_pic: prof_pic.jpg
+prof_pic: prof_pic.jpg
+
+# Contact (no phone number on the public site)
+email: jpanchal@andrew.cmu.edu
+github: janmayjp
+linkedin: janmay-panchal
+
+
+markdown: kramdown
+kramdown:
+  input: GFM
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+exclude:
+  - PRODUCT.md
+  - DESIGN.md
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - .impeccable
+  - vendor

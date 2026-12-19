@@ -1,0 +1,7 @@
+---
+layout: page
+title: projects
+description: Systems I've built and studies I've run, with the numbers they produced.
+permalink: /projects/
+---
+{%- for p in site.data.projects -%}{% include project.html p=p full=true level=2 %}{%- endfor -%}

@@ -1,0 +1,83 @@
+# selected: true puts a project on the home page.
+- id: recommender
+  title: Movie Recommendation System
+  where: Machine Learning in Production (17-645), CMU
+  dates: Sep – Dec 2026
+  selected: true
+  lede: A production movie recommender built on EASE collaborative filtering.
+  figures:
+    - value: "16M+"
+      label: recommendations
+    - value: "750K+"
+      label: users
+    - value: "99.7%"
+      label: availability
+    - value: "~7 ms"
+      label: p95 latency
+  points:
+    - Automated retraining behind a deployment gate with zero-downtime hot reload — 3 model updates shipped in 72 hours.
+    - User-level A/B tests showed a cost-aware reranker cut licensing cost per view by 11.7% without hurting engagement.
+    - LLM-based cold start (Claude), with Prometheus and Grafana alerting.
+  stack: [Python, Flask, Kafka, Docker, Prometheus, Grafana]
+- id: causaltrace
+  title: "CausalTrace: causal influence of sources in deep research agents"
+  where: Advanced NLP (11-711), CMU
+  dates: Oct – Dec 2026
+  selected: true
+  lede: Do a research agent's citations reflect the sources that actually shaped its answer?
+  figures:
+    - value: "18.6K"
+      label: agent runs
+    - value: "2,079"
+      label: sources tested
+    - value: "+24%"
+      label: AUROC over baseline
+  points:
+    - Designed a counterfactual study of ~18.6K agent runs and 2,079 retrieved sources.
+    - Trained a Qwen3-4B LoRA model to predict source influence without reruns, beating a text-similarity baseline by 24% AUROC.
+    - Used predicted influence as a step-level DPO reward to fine-tune the agent's search decisions.
+  stack: [PyTorch, Qwen3-4B, LoRA, DPO]
+  links:
+    - label: code
+      url: https://github.com/surya-ravindra06/causaltrace-code
+- id: hr-rag
+  title: HR Policy RAG Agent
+  where: Independent project
+  dates: Jan – Apr 2026
+  selected: true
+  lede: An agentic RAG copilot for HR policy questions, built as a LangGraph state machine.
+  points:
+    - Grades evidence from a private Pinecone knowledge base first, and falls back to Tavily web search only when needed.
+    - Ingests multiple file formats, top-4 retrieval, deployed on AWS.
+    - FastAPI endpoints with admin-key auth, SQLite audit logging of every decision trace, Docker packaging.
+  stack: [LangGraph, OpenRouter, Pinecone, FastAPI, Docker, AWS]
+  links:
+    - label: code
+      url: https://github.com/janmayjp/HR-Policy-RAG-Agent
+- id: llama2
+  title: Llama-2 from scratch
+  where: Carnegie Mellon University
+  dates: Aug – Sep 2026
+  lede: BPE tokenization and Llama-2 components implemented from scratch in PyTorch.
+  figures:
+    - value: "< 5.5"
+      label: validation perplexity
+  points:
+    - Pretrained under a fixed FLOP budget, then fine-tuned for sentiment classification.
+  stack: [PyTorch]
+- id: gnss
+  title: Real-time satellite signal monitoring
+  where: Pandit Deendayal Energy University
+  dates: Jan – May 2025
+  lede: A real-time ETL pipeline over live GNSS satellite data.
+  points:
+    - Decoded live GNSS data, streamed it through Apache Kafka, transformed it with PySpark, and flagged SNR drops and satellite drift in a Streamlit view.
+  stack: [Kafka, PySpark, Streamlit]
+- id: dentaiguide
+  title: DentAIguide
+  where: Arth Infosoft
+  dates: Feb – May 2024
+  lede: A full-stack AI dental consultancy platform with voice consultations.
+  points:
+    - Authentication, appointment scheduling, real-time slot validation and admin management.
+  stack: [Next.js, TypeScript, PostgreSQL, Tailwind CSS, Clerk, Vapi]

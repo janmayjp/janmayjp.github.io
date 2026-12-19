@@ -1,0 +1,572 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-19T01:30:20+00:00",
+  "title": "Design System: janmayjp.github.io",
+  "extensions": {
+    "colorMeta": {
+      "carnegie-red": {
+        "role": "primary",
+        "displayName": "Carnegie Red",
+        "canonical": "#C41230",
+        "oklch": "oklch(52.4% 0.203 21.6)",
+        "tonalRamp": [
+          "#1C0203",
+          "#470B10",
+          "#781921",
+          "#AC2834",
+          "#E13C49",
+          "#FA7677",
+          "#FFB2AF",
+          "#FEE9E7"
+        ],
+        "themes": {
+          "light": "accent, link, focus",
+          "dark": "top rule, band rules, venue badge"
+        }
+      },
+      "deep-red": {
+        "role": "primary",
+        "displayName": "Deep Red",
+        "canonical": "#8A0C22",
+        "oklch": "oklch(40.6% 0.155 20.6)",
+        "tonalRamp": [
+          "#190405",
+          "#401416",
+          "#6D282B",
+          "#9D3D41",
+          "#CE555A",
+          "#E88484",
+          "#FCB3B2",
+          "#FEE9E8"
+        ]
+      },
+      "gold": {
+        "role": "secondary",
+        "displayName": "Carnegie Gold",
+        "canonical": "#FDB515",
+        "oklch": "oklch(82.0% 0.167 79.1)",
+        "tonalRamp": [
+          "#140800",
+          "#332101",
+          "#583C03",
+          "#7F5906",
+          "#A87815",
+          "#D19A31",
+          "#EDC27B",
+          "#FEECD0"
+        ],
+        "themes": {
+          "light": "title underscore, selection, skip link",
+          "dark": "accent, link, focus"
+        }
+      },
+      "gold-light": {
+        "role": "secondary",
+        "displayName": "Pale Gold",
+        "canonical": "#FFD978",
+        "oklch": "oklch(89.8% 0.124 88.4)",
+        "tonalRamp": [
+          "#100A00",
+          "#302300",
+          "#533F00",
+          "#795D00",
+          "#A07D08",
+          "#BEA259",
+          "#DDC791",
+          "#FDEDC8"
+        ]
+      },
+      "black": {
+        "role": "neutral",
+        "displayName": "Carnegie Black",
+        "canonical": "#0F0E0E",
+        "oklch": "oklch(16.5% 0.002 17.3)",
+        "tonalRamp": [
+          "#0C0B0B",
+          "#262525",
+          "#434242",
+          "#626161",
+          "#838282",
+          "#A6A4A4",
+          "#CAC9C9",
+          "#EFEEEE"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#FFFFFF",
+        "oklch": "oklch(100.0% 0.000 89.9)",
+        "tonalRamp": [
+          "#0B0B0B",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#A5A5A5",
+          "#C9C9C9",
+          "#EEEEEE"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#151414",
+        "oklch": "oklch(19.2% 0.002 17.3)",
+        "tonalRamp": [
+          "#0C0B0B",
+          "#262525",
+          "#434242",
+          "#626161",
+          "#838282",
+          "#A6A4A4",
+          "#CAC9C9",
+          "#EFEEEE"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Ink Secondary",
+        "canonical": "#57524D",
+        "oklch": "oklch(44.2% 0.010 67.6)",
+        "tonalRamp": [
+          "#0E0A07",
+          "#292420",
+          "#46413C",
+          "#65605B",
+          "#87817C",
+          "#AAA49E",
+          "#CEC8C2",
+          "#F3EDE7"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#E7E2DB",
+        "oklch": "oklch(91.5% 0.011 76.6)",
+        "tonalRamp": [
+          "#0E0B06",
+          "#28241F",
+          "#45413C",
+          "#65605A",
+          "#86827B",
+          "#A9A49E",
+          "#CDC8C1",
+          "#F3EEE7"
+        ]
+      },
+      "night-ink": {
+        "role": "neutral",
+        "displayName": "Night Ink",
+        "canonical": "#F2EFEA",
+        "oklch": "oklch(95.3% 0.007 80.7)",
+        "tonalRamp": [
+          "#0D0B08",
+          "#272521",
+          "#44423E",
+          "#63615D",
+          "#85827D",
+          "#A7A5A0",
+          "#CCC9C4",
+          "#F1EEE9"
+        ]
+      },
+      "night-ink-2": {
+        "role": "neutral",
+        "displayName": "Night Ink Secondary",
+        "canonical": "#B3ADA6",
+        "oklch": "oklch(75.1% 0.012 71.9)",
+        "tonalRamp": [
+          "#0E0A06",
+          "#29241F",
+          "#46413B",
+          "#66605A",
+          "#87817B",
+          "#AAA49D",
+          "#CEC8C1",
+          "#F4EDE6"
+        ]
+      },
+      "night-rule": {
+        "role": "neutral",
+        "displayName": "Night Hairline",
+        "canonical": "#2B2827",
+        "oklch": "oklch(28.0% 0.005 39.4)",
+        "tonalRamp": [
+          "#0D0A0A",
+          "#272423",
+          "#444140",
+          "#64605F",
+          "#858180",
+          "#A8A4A3",
+          "#CCC8C7",
+          "#F1EDEC"
+        ]
+      },
+      "night-band": {
+        "role": "neutral",
+        "displayName": "Night Band",
+        "canonical": "#1A1817",
+        "oklch": "oklch(21.1% 0.004 48.5)",
+        "tonalRamp": [
+          "#0D0B0A",
+          "#272423",
+          "#444140",
+          "#63615F",
+          "#848280",
+          "#A7A4A3",
+          "#CBC8C7",
+          "#F1EEEC"
+        ]
+      },
+      "footer-ink": {
+        "role": "neutral",
+        "displayName": "Footer Ink",
+        "canonical": "#E9E5DF",
+        "oklch": "oklch(92.3% 0.009 78.3)",
+        "tonalRamp": [
+          "#0D0B07",
+          "#282520",
+          "#45413D",
+          "#64615C",
+          "#85827C",
+          "#A8A49F",
+          "#CCC8C3",
+          "#F2EEE8"
+        ]
+      },
+      "footer-rule": {
+        "role": "neutral",
+        "displayName": "Footer Hairline",
+        "canonical": "#3A3634",
+        "oklch": "oklch(33.6% 0.007 48.5)",
+        "tonalRamp": [
+          "#0E0A09",
+          "#282422",
+          "#45413F",
+          "#65605E",
+          "#86817F",
+          "#A9A4A1",
+          "#CDC8C5",
+          "#F2EDEB"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The home-page name only; surname 700 in the accent."
+      },
+      "page-title": {
+        "displayName": "Page Title",
+        "purpose": "Inner-page titles, capitalised."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section titles, always with the gold underscore."
+      },
+      "greeting": {
+        "displayName": "Greeting",
+        "purpose": "The 'Hi there!' line opening the bio."
+      },
+      "figure": {
+        "displayName": "Figure",
+        "purpose": "Readout values, tabular lining numerals, accent colour."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Project titles, max 36ch."
+      },
+      "title-sm": {
+        "displayName": "Title Small",
+        "purpose": "Timeline organisations."
+      },
+      "brand": {
+        "displayName": "Brand",
+        "purpose": "Header brand mark."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "404 message."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "All reading text, 66-68ch; bold is 650."
+      },
+      "role": {
+        "displayName": "Role",
+        "purpose": "Role and affiliation line under the name."
+      },
+      "nav": {
+        "displayName": "Nav",
+        "purpose": "Header links."
+      },
+      "body-sm": {
+        "displayName": "Body Small",
+        "purpose": "News dates, timeline roles, course lists, advisors, 'All ...' links."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Portrait caption, project meta, dates, stack, publication meta, credits, social links."
+      },
+      "badge": {
+        "displayName": "Badge",
+        "purpose": "Venue abbreviation in the publication badge (year at 600 0.75rem)."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Readout labels only, uppercase."
+      }
+    },
+    "themes": {
+      "attribute": "data-theme on <html>",
+      "source-order": [
+        "?theme= query",
+        "localStorage 'theme'",
+        "light (default; system preference not followed)"
+      ],
+      "light": {
+        "bg": "paper",
+        "ink": "ink",
+        "ink-2": "ink-2",
+        "rule": "rule",
+        "accent": "carnegie-red",
+        "accent-ink": "carnegie-red",
+        "link": "carnegie-red",
+        "link-line": "gold",
+        "link-hover": "deep-red",
+        "focus": "carnegie-red",
+        "band": "black",
+        "footer-bg": "black"
+      },
+      "dark": {
+        "bg": "black",
+        "ink": "night-ink",
+        "ink-2": "night-ink-2",
+        "rule": "night-rule",
+        "accent": "carnegie-red",
+        "accent-ink": "gold",
+        "link": "gold",
+        "link-line": "carnegie-red",
+        "link-hover": "gold-light",
+        "focus": "gold",
+        "band": "night-band",
+        "footer-bg": "night-band"
+      }
+    },
+    "shadows": [],
+    "rules": [
+      {
+        "name": "page-top-rule",
+        "value": "4px solid #C41230",
+        "purpose": "Top edge of <body>, both themes."
+      },
+      {
+        "name": "band-rule",
+        "value": "3px solid #C41230",
+        "purpose": "Top of the affiliation strip and footer."
+      },
+      {
+        "name": "title-underscore",
+        "value": "3rem x 3px #FDB515",
+        "purpose": "Under every section title, on the hairline."
+      },
+      {
+        "name": "nav-active",
+        "value": "2px solid accent",
+        "purpose": "Current nav link."
+      },
+      {
+        "name": "hairline",
+        "value": "1px solid var(--rule)",
+        "purpose": "All entry separators and borders."
+      }
+    ],
+    "focus": {
+      "value": "outline: 2px solid var(--focus); outline-offset: 3px",
+      "purpose": "All :focus-visible; red in light, gold in dark."
+    },
+    "header": {
+      "backdrop": "color-mix(in srgb, var(--bg) 92%, transparent) + blur(8px)"
+    },
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Theme cross-fade (0.4s) and theme-icon rotate (0.4s)."
+      },
+      {
+        "name": "hover",
+        "value": "0.2s",
+        "purpose": "Link colour, underline and border transitions."
+      },
+      {
+        "name": "icon-fade",
+        "value": "opacity 0.3s; inactive icon rotate(-60deg) scale(.6)",
+        "purpose": "Theme toggle swap."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "transition-duration: 0s; scroll-behavior: auto",
+        "purpose": "prefers-reduced-motion: reduce."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "narrow",
+        "value": "44rem",
+        "purpose": "max-width; single column, nav on second row, portrait thumbnail, stacked news, 2-up readouts."
+      }
+    ],
+    "icons": {
+      "set": "Lucide",
+      "stroke": 1.75,
+      "strokeSmall": 2,
+      "size": "1.2rem",
+      "sizeInline": "0.85em"
+    }
+  },
+  "components": [
+    {
+      "name": "Header and Navigation",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Sticky translucent header: serif brand left, lowercase links right; current page gets a 2px accent underline.",
+      "html": "<header class=\"ds-header\"><a class=\"ds-brand\" href=\"#\">Janmay <b>Panchal</b></a><ul class=\"ds-nav\"><li><a href=\"#\" aria-current=\"page\">about</a></li><li><a href=\"#\">projects</a></li><li><a href=\"#\">news</a></li><li><a href=\"#\">cv</a></li></ul><button class=\"ds-theme-btn\" type=\"button\" aria-label=\"Switch to dark theme\"><svg width=\"19\" height=\"19\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"M12 2v2\"/><path d=\"M12 20v2\"/><path d=\"m4.93 4.93 1.41 1.41\"/><path d=\"m17.66 17.66 1.41 1.41\"/><path d=\"M2 12h2\"/><path d=\"M20 12h2\"/><path d=\"m6.34 17.66-1.41 1.41\"/><path d=\"m19.07 4.93-1.41 1.41\"/></svg></button></header>",
+      "css": ":host{--carnegie-red:#C41230;--deep-red:#8A0C22;--gold:#FDB515;--black:#0F0E0E;--bg:#FFFFFF;--ink:#151414;--ink-2:#57524D;--rule:#E7E2DB;--accent:#C41230;--link:#C41230;--link-hover:#8A0C22;--focus:#C41230;--band:#0F0E0E;--font-serif:'Source Serif 4',Georgia,serif;--font-text:'Albert Sans',system-ui,sans-serif;font:400 1.0625rem/1.65 var(--font-text);color:var(--ink);} .ds-header{display:flex;align-items:center;gap:1.5rem;min-height:3.6rem;padding:0 1.25rem;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-top:4px solid var(--carnegie-red);border-bottom:1px solid var(--rule);} .ds-brand{font:400 1.2rem/1 var(--font-serif);color:var(--ink);text-decoration:none;margin-right:auto;} .ds-brand b{font-weight:700;color:var(--accent);} .ds-nav{display:flex;gap:1.75rem;list-style:none;margin:0;padding:0;} .ds-nav a{color:var(--ink-2);text-decoration:none;font-size:1rem;padding-block:.35rem;border-bottom:2px solid transparent;transition:color .2s;} .ds-nav a:hover{color:var(--ink);} .ds-nav a[aria-current=page]{color:var(--ink);border-bottom-color:var(--accent);} .ds-theme-btn{display:inline-grid;place-items:center;width:2.4rem;height:2.4rem;padding:0;cursor:pointer;color:var(--ink);background:transparent;border:1px solid var(--rule);border-radius:0;transition:border-color .2s,color .2s;} .ds-theme-btn:hover{border-color:var(--accent);color:var(--accent);} :focus-visible{outline:2px solid var(--focus);outline-offset:3px;}"
+    },
+    {
+      "name": "Theme Toggle",
+      "kind": "button",
+      "refersTo": "theme-toggle",
+      "description": "2.4rem square hairline button holding stacked Lucide sun/moon icons; hover takes the accent.",
+      "html": "<button class=\"ds-theme-btn\" type=\"button\" aria-label=\"Switch to dark theme\"><svg width=\"19\" height=\"19\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"M12 2v2\"/><path d=\"M12 20v2\"/><path d=\"m4.93 4.93 1.41 1.41\"/><path d=\"m17.66 17.66 1.41 1.41\"/><path d=\"M2 12h2\"/><path d=\"M20 12h2\"/><path d=\"m6.34 17.66-1.41 1.41\"/><path d=\"m19.07 4.93-1.41 1.41\"/></svg></button>",
+      "css": ":host{--carnegie-red:#C41230;--deep-red:#8A0C22;--gold:#FDB515;--black:#0F0E0E;--bg:#FFFFFF;--ink:#151414;--ink-2:#57524D;--rule:#E7E2DB;--accent:#C41230;--link:#C41230;--link-hover:#8A0C22;--focus:#C41230;--band:#0F0E0E;--font-serif:'Source Serif 4',Georgia,serif;--font-text:'Albert Sans',system-ui,sans-serif;font:400 1.0625rem/1.65 var(--font-text);color:var(--ink);} .ds-theme-btn{display:inline-grid;place-items:center;width:2.4rem;height:2.4rem;padding:0;cursor:pointer;color:var(--ink);background:transparent;border:1px solid var(--rule);border-radius:0;transition:border-color .2s,color .2s;} .ds-theme-btn:hover{border-color:var(--accent);color:var(--accent);} :focus-visible{outline:2px solid var(--focus);outline-offset:3px;}"
+    },
+    {
+      "name": "Social Link",
+      "kind": "chip",
+      "refersTo": "social-link",
+      "description": "Square bordered chip: Lucide icon plus lowercase label.",
+      "html": "<a class=\"ds-social\" href=\"#\"><svg width=\"19\" height=\"19\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect width=\"20\" height=\"16\" x=\"2\" y=\"4\" rx=\"1\"/><path d=\"m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7\"/></svg><span>email</span></a>",
+      "css": ":host{--carnegie-red:#C41230;--deep-red:#8A0C22;--gold:#FDB515;--black:#0F0E0E;--bg:#FFFFFF;--ink:#151414;--ink-2:#57524D;--rule:#E7E2DB;--accent:#C41230;--link:#C41230;--link-hover:#8A0C22;--focus:#C41230;--band:#0F0E0E;--font-serif:'Source Serif 4',Georgia,serif;--font-text:'Albert Sans',system-ui,sans-serif;font:400 1.0625rem/1.65 var(--font-text);color:var(--ink);} .ds-social{display:inline-flex;align-items:center;gap:.5rem;padding:.5rem .8rem;border:1px solid var(--rule);border-radius:0;color:var(--ink);text-decoration:none;font-size:.9rem;transition:border-color .2s,color .2s;} .ds-social:hover{border-color:var(--accent);color:var(--link);} :focus-visible{outline:2px solid var(--focus);outline-offset:3px;}"
+    },
+    {
+      "name": "Section Title",
+      "kind": "custom",
+      "refersTo": "section-title",
+      "description": "Serif headline over a hairline with the 3rem gold underscore.",
+      "html": "<h2 class=\"ds-block-title\">Selected projects</h2>",
+      "css": ":host{--carnegie-red:#C41230;--deep-red:#8A0C22;--gold:#FDB515;--black:#0F0E0E;--bg:#FFFFFF;--ink:#151414;--ink-2:#57524D;--rule:#E7E2DB;--accent:#C41230;--link:#C41230;--link-hover:#8A0C22;--focus:#C41230;--band:#0F0E0E;--font-serif:'Source Serif 4',Georgia,serif;--font-text:'Albert Sans',system-ui,sans-serif;font:400 1.0625rem/1.65 var(--font-text);color:var(--ink);} .ds-block-title{position:relative;margin:0;padding-bottom:.55rem;border-bottom:1px solid var(--rule);font:600 1.75rem/1.15 var(--font-serif);color:var(--ink);} .ds-block-title::after{content:'';position:absolute;left:0;bottom:-1px;width:3rem;height:3px;background:var(--gold);}"
+    },
+    {
+      "name": "Affiliation Strip",
+      "kind": "custom",
+      "refersTo": "affiliation-strip",
+      "description": "Black band with a 3px red top rule carrying the official CMU/SCS and LTI marks (logo files shown here as placeholders).",
+      "html": "<div class=\"ds-affil\"><span class=\"ds-logo\">CMU / SCS wordmark</span><span class=\"ds-logo\">LTI mark</span></div>",
+      "css": ":host{--carnegie-red:#C41230;--deep-red:#8A0C22;--gold:#FDB515;--black:#0F0E0E;--bg:#FFFFFF;--ink:#151414;--ink-2:#57524D;--rule:#E7E2DB;--accent:#C41230;--link:#C41230;--link-hover:#8A0C22;--focus:#C41230;--band:#0F0E0E;--font-serif:'Source Serif 4',Georgia,serif;--font-text:'Albert Sans',system-ui,sans-serif;font:400 1.0625rem/1.65 var(--font-text);color:var(--ink);} .ds-affil{display:flex;flex-wrap:wrap;align-items:center;gap:1.25rem 2.75rem;padding:1.4rem 1.75rem;background:var(--band);border-top:3px solid var(--carnegie-red);} .ds-logo{color:#FFFFFF;font-size:.9rem;opacity:.85;}"
+    },
+    {
+      "name": "News Table",
+      "kind": "custom",
+      "refersTo": "news-date",
+      "description": "Dated two-column table; accent month-year, ruled rows.",
+      "html": "<table class=\"ds-news\"><tbody><tr><th scope=\"row\">Dec 2026</th><td>Finished CausalTrace for Advanced NLP.</td></tr><tr><th scope=\"row\">Aug 2026</th><td>Started the MCDS in the Language Technologies Institute.</td></tr></tbody></table>",
+      "css": ":host{--carnegie-red:#C41230;--deep-red:#8A0C22;--gold:#FDB515;--black:#0F0E0E;--bg:#FFFFFF;--ink:#151414;--ink-2:#57524D;--rule:#E7E2DB;--accent:#C41230;--link:#C41230;--link-hover:#8A0C22;--focus:#C41230;--band:#0F0E0E;--font-serif:'Source Serif 4',Georgia,serif;--font-text:'Albert Sans',system-ui,sans-serif;font:400 1.0625rem/1.65 var(--font-text);color:var(--ink);} .ds-news{width:100%;border-collapse:collapse;} .ds-news th,.ds-news td{padding:.75rem 1rem .75rem 0;border-bottom:1px solid var(--rule);vertical-align:baseline;text-align:left;} .ds-news th{width:6.5rem;font-weight:600;font-size:.95rem;color:var(--accent);white-space:nowrap;font-variant-numeric:tabular-nums;}"
+    },
+    {
+      "name": "Project Entry with Readings",
+      "kind": "card",
+      "refersTo": "readout-value",
+      "description": "Serif title and meta, lede, then a ruled readout strip of measured figures.",
+      "html": "<article class=\"ds-work\"><header class=\"ds-work-head\"><h3>Movie Recommendation System</h3><p>Machine Learning in Production, CMU · Sep – Dec 2026</p></header><p class=\"ds-lede\">A production movie recommender built on EASE collaborative filtering.</p><dl class=\"ds-readings\"><div><dt>Recommendations</dt><dd>16M+</dd></div><div><dt>Users</dt><dd>750K+</dd></div><div><dt>Availability</dt><dd>99.7%</dd></div><div><dt>p95 latency</dt><dd>~7 ms</dd></div></dl><p class=\"ds-foot\"><a href=\"#\">code<svg width=\"13\" height=\"13\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"margin-left:.2em;vertical-align:-.05em\"><path d=\"M7 7h10v10\"/><path d=\"M7 17 17 7\"/></svg></a></p></article>",
+      "css": ":host{--carnegie-red:#C41230;--deep-red:#8A0C22;--gold:#FDB515;--black:#0F0E0E;--bg:#FFFFFF;--ink:#151414;--ink-2:#57524D;--rule:#E7E2DB;--accent:#C41230;--link:#C41230;--link-hover:#8A0C22;--focus:#C41230;--band:#0F0E0E;--font-serif:'Source Serif 4',Georgia,serif;--font-text:'Albert Sans',system-ui,sans-serif;font:400 1.0625rem/1.65 var(--font-text);color:var(--ink);} .ds-work-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.3rem 1.5rem;} .ds-work-head h3{margin:0;font:600 1.3rem/1.3 var(--font-serif);} .ds-work-head p{margin:0;color:var(--ink-2);font-size:.9rem;} .ds-lede{margin:.45rem 0 0;} .ds-readings{display:grid;grid-template-columns:repeat(auto-fit,minmax(8.5rem,1fr));margin:1.1rem 0 0;border-block:1px solid var(--rule);max-width:44rem;} .ds-readings div{padding:.6rem .9rem .65rem;border-left:1px solid var(--rule);} .ds-readings div:first-child{border-left:0;padding-left:0;} .ds-readings dt{font:600 .75rem/1.3 var(--font-text);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2);} .ds-readings dd{margin:.2rem 0 0;font:600 1.35rem/1.15 var(--font-serif);font-variant-numeric:tabular-nums lining-nums;color:var(--accent);} .ds-foot{margin:1rem 0 0;font-size:.9rem;} .ds-foot a{color:var(--link);font-weight:600;text-decoration:none;transition:color .2s;} .ds-foot a:hover{color:var(--link-hover);} :focus-visible{outline:2px solid var(--focus);outline-offset:3px;}"
+    },
+    {
+      "name": "Timeline with Courses",
+      "kind": "custom",
+      "refersTo": "course-code",
+      "description": "Dates column beside serif organisation, role line and accent course codes.",
+      "html": "<ol class=\"ds-tl\"><li><span class=\"ds-dates\">Expected May 2028</span><div><h3>Carnegie Mellon University</h3><p class=\"ds-role\">Master of Computational Data Science · Pittsburgh, PA</p><ul class=\"ds-courses\"><li><span>11-711</span> Advanced Natural Language Processing</li><li><span>10-601</span> Introduction to Machine Learning</li></ul></div></li></ol>",
+      "css": ":host{--carnegie-red:#C41230;--deep-red:#8A0C22;--gold:#FDB515;--black:#0F0E0E;--bg:#FFFFFF;--ink:#151414;--ink-2:#57524D;--rule:#E7E2DB;--accent:#C41230;--link:#C41230;--link-hover:#8A0C22;--focus:#C41230;--band:#0F0E0E;--font-serif:'Source Serif 4',Georgia,serif;--font-text:'Albert Sans',system-ui,sans-serif;font:400 1.0625rem/1.65 var(--font-text);color:var(--ink);} .ds-tl{list-style:none;margin:0;padding:0;} .ds-tl>li{display:grid;grid-template-columns:10.5rem minmax(0,1fr);gap:1.5rem;} .ds-dates{color:var(--ink-2);font-size:.9rem;font-variant-numeric:tabular-nums;padding-top:.25rem;} .ds-tl h3{margin:0;font:600 1.2rem/1.35 var(--font-serif);} .ds-role{margin:.15rem 0 0;color:var(--ink-2);font-size:.95rem;} .ds-courses{list-style:none;margin:.8rem 0 0;padding:0;display:grid;gap:.3rem;font-size:.95rem;} .ds-courses span{display:inline-block;min-width:8.25rem;font-weight:600;font-variant-numeric:tabular-nums;color:var(--accent);}"
+    },
+    {
+      "name": "Publication Badge",
+      "kind": "chip",
+      "refersTo": "venue-badge",
+      "description": "Carnegie-red venue block with white uppercase abbreviation and year, beside the paper title.",
+      "html": "<div class=\"ds-pub\"><span class=\"ds-venue\">ICICN<small>2025</small></span><div><a class=\"ds-pub-title\" href=\"#\">A Comprehensive Assessment of Deep Learning Techniques for Attack Detection in IoV Networks</a><p>IEEE ICICN 2025 · IEEE Xplore</p></div></div>",
+      "css": ":host{--carnegie-red:#C41230;--deep-red:#8A0C22;--gold:#FDB515;--black:#0F0E0E;--bg:#FFFFFF;--ink:#151414;--ink-2:#57524D;--rule:#E7E2DB;--accent:#C41230;--link:#C41230;--link-hover:#8A0C22;--focus:#C41230;--band:#0F0E0E;--font-serif:'Source Serif 4',Georgia,serif;--font-text:'Albert Sans',system-ui,sans-serif;font:400 1.0625rem/1.65 var(--font-text);color:var(--ink);} .ds-pub{display:grid;grid-template-columns:5.5rem minmax(0,1fr);gap:1.25rem;} .ds-venue{align-self:start;display:flex;flex-direction:column;align-items:center;padding:.45rem .3rem;background:var(--carnegie-red);color:#FFFFFF;font:700 .9rem/1 var(--font-text);letter-spacing:.06em;text-transform:uppercase;border-radius:0;} .ds-venue small{font:600 .75rem/1.2 var(--font-text);letter-spacing:.06em;margin-top:.3rem;} .ds-pub-title{font-weight:600;color:var(--ink);text-decoration-color:var(--rule);transition:color .2s;} .ds-pub-title:hover{color:var(--link);} .ds-pub p{margin:.3rem 0 0;color:var(--ink-2);font-size:.9rem;} :focus-visible{outline:2px solid var(--focus);outline-offset:3px;}"
+    },
+    {
+      "name": "Footer",
+      "kind": "custom",
+      "refersTo": "footer",
+      "description": "Black band with a 3px red top rule, social chips and gold-linked credits.",
+      "html": "<footer class=\"ds-footer\"><a class=\"ds-fsocial\" href=\"#\"><svg width=\"19\" height=\"19\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect width=\"20\" height=\"16\" x=\"2\" y=\"4\" rx=\"1\"/><path d=\"m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7\"/></svg><span>email</span></a><p>© 2026 Janmay Panchal. Built with <a href=\"#\">Jekyll</a>. Hosted by <a href=\"#\">GitHub Pages</a>.</p></footer>",
+      "css": ":host{--carnegie-red:#C41230;--deep-red:#8A0C22;--gold:#FDB515;--black:#0F0E0E;--bg:#FFFFFF;--ink:#151414;--ink-2:#57524D;--rule:#E7E2DB;--accent:#C41230;--link:#C41230;--link-hover:#8A0C22;--focus:#C41230;--band:#0F0E0E;--font-serif:'Source Serif 4',Georgia,serif;--font-text:'Albert Sans',system-ui,sans-serif;font:400 1.0625rem/1.65 var(--font-text);color:var(--ink);} .ds-footer{padding:2.5rem 1.25rem 2.75rem;background:var(--black);color:#E9E5DF;border-top:3px solid var(--carnegie-red);} .ds-fsocial{display:inline-flex;align-items:center;gap:.5rem;padding:.5rem .8rem;border:1px solid #3A3634;color:#F2EFEA;text-decoration:none;font-size:.9rem;transition:border-color .2s,color .2s;} .ds-fsocial:hover{color:var(--gold);border-color:var(--gold);} .ds-footer p{margin:1.25rem 0 0;color:#B3ADA6;font-size:.9rem;} .ds-footer p a{color:var(--gold);} .ds-footer p a:hover{color:#FFD978;} .ds-footer :focus-visible{outline:2px solid var(--gold);outline-offset:3px;}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Carnegie Faculty Page",
+    "overview": "A familiar al-folio academic homepage, kept familiar on purpose: name block, bio beside a portrait, a dated news table, selected work, a timeline, publications, a footer. Identity does not come from layout invention. It comes from three things only: Carnegie red, black and gold; a serif name with the surname set bold in the accent; and the official CMU/SCS and LTI marks sitting on a black strip as they were designed to sit.\n\nThe page is quiet and dense in the way a faculty page is dense: one 58rem column, hairline rules between every entry, square corners, no shadows, no imagery beyond the portrait and the logos. The one place it gets loud is the numbers. Project figures are pulled out of prose into ruled readout strips and set in the accent serif, because measured results are what this person leads with.\n\nTwo themes share one structure, switched by `data-theme` on `<html>`. Light is white paper with Carnegie red as the accent and link colour. Dark is near-black with gold taking over that role. Red stays as the 4px top rule, the strip and footer rules, and the venue badges in both themes. The rejected stage-lighting world (cyclorama horizon, LX cue labels, stencil display type, glows) is gone and must not return.",
+    "keyCharacteristics": [
+      "al-folio structure, unmodified in order and rhythm",
+      "Carnegie red accent in light, gold accent in dark, black bands in both",
+      "Source Serif 4 for name, titles and figures; Albert Sans for everything read",
+      "Square corners, 1px hairlines, no shadows",
+      "Gold underscore beneath every section title",
+      "Numbers pulled into ruled readout strips"
+    ],
+    "rules": [
+      {
+        "name": "The Tricolour Rule",
+        "body": "Red, black and gold appear together in both themes. Red is the identity colour (surname, brand, rules, markers, badges) everywhere. Gold is the underscore and link underline in light, and the link and small-text accent in dark. Gold never sets text on white; red never sets body-size text on near-black.",
+        "section": "colors"
+      },
+      {
+        "name": "The Gold-Is-Not-Text-On-White Rule",
+        "body": "Gold never carries text on the white ground; it fails contrast. In light it appears only as the title underscore, the selection fill and the skip link (with black text).",
+        "section": "colors"
+      },
+      {
+        "name": "The Serif-Names Rule",
+        "body": "Serif marks things that are named or measured; sans carries sentences. Do not set body copy in the serif or headings in the sans.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tabular Rule",
+        "body": "Every date, figure and course code uses tabular numerals so columns of them align.",
+        "section": "typography"
+      },
+      {
+        "name": "The Rules-Not-Shadows Rule",
+        "body": "Separation is drawn with a line or a band, never a shadow or a glow.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** keep the al-folio order: name, role, bio with portrait, affiliation strip, news, selected projects, experience, education, publications, footer.",
+      "**Do** use carnegie-red as the accent in light and gold in dark, through the theme variables rather than hard-coded hexes.",
+      "**Do** put the 3rem by 3px gold underscore under every section title.",
+      "**Do** put project numbers in a readout strip (uppercase label over serif figure) instead of leaving them only in prose.",
+      "**Do** use tabular numerals for dates, figures and course codes.",
+      "**Do** separate entries with 1px hairlines and bands, and keep every corner square.",
+      "**Do** use Lucide outline icons at stroke 1.75, inlined as SVG with `aria-hidden`.",
+      "**Do** show the CMU/SCS and LTI marks as the official files on the black strip, unaltered.",
+      "**Do** keep a 2px accent focus outline with 3px offset on every interactive element, in both themes."
+    ],
+    "donts": [
+      "**Don't** bring back any of the stage world: cyclorama gradients, LX cue numbers, stencil display type, glows or lighting metaphors.",
+      "**Don't** add shadows, glows or rounded corners.",
+      "**Don't** set gold text on the white ground.",
+      "**Don't** use red and gold as text accents together in one theme.",
+      "**Don't** add uppercase tracked labels above titles. Uppercase tracking belongs only to readout labels and the venue badge.",
+      "**Don't** recolour, redraw or put the official logos on a light ground.",
+      "**Don't** use emoji or glyph characters as icons.",
+      "**Don't** add font families beyond Source Serif 4 and Albert Sans."
+    ]
+  }
+}

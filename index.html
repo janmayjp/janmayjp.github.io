@@ -1,10 +1,65 @@
-<!DOCTYPE html>
-<html>
-<head>
-    <title>Janmay Panchal</title>
-</head>
-<body>
-    <h1>Janmay Panchal</h1>
-    <p>Student</p>
-</body>
-</html>
+---
+layout: default
+title: about
+body_class: home
+---
+<div class="wrap hero">
+  <header class="intro">
+    <h1 class="name">{{ site.first_name }} <span>{{ site.last_name }}</span></h1>
+    <p class="role">
+      {%- assign segs = site.role | split: " · " -%}
+      {%- for s in segs -%}<span class="role-seg">{{ s }}{% unless forloop.last %}<span class="role-sep" aria-hidden="true">&nbsp;·</span>{% endunless %}</span>{% unless forloop.last %}&#32;{% endunless %}{%- endfor -%}
+      <a class="role-aff" href="{{ site.affiliation_url }}">{%- assign aff = site.affiliation | split: ", " -%}{%- for a in aff -%}<span class="role-seg">{{ a }}{% unless forloop.last %},{% endunless %}</span>{% unless forloop.last %}&#32;{% endunless %}{%- endfor -%}</a>
+    </p>
+  </header>
+
+  <figure class="portrait">
+    <img src="{{ '/assets/img/' | append: site.prof_pic | relative_url }}" alt="{{ site.title }} holding a bound B.Tech thesis beside the inauguration plaque at Pandit Deendayal Energy University" width="840" height="1120">
+    <figcaption>
+      <a href="https://www.lti.cs.cmu.edu/">Language Technologies<br>Institute (LTI)</a><br>
+      School of Computer Science<br>
+      Carnegie Mellon University<br>
+      Pittsburgh, PA
+    </figcaption>
+    {% include social.html %}
+  </figure>
+
+  <div class="bio">
+    <p class="hello">Hi there!</p>
+    <p>I'm a Master of Computational Data Science (MCDS) student in the <a href="https://www.lti.cs.cmu.edu/">Language Technologies Institute (LTI)</a> at <a href="https://www.lti.cs.cmu.edu/">Carnegie Mellon University</a>'s School of Computer Science.</p>
+    <p>At CMU, I built a production movie recommender for <em>Machine Learning in Production</em> that served <strong>16M+ recommendations to 750K+ users</strong> at 99.7% availability, and <a href="{{ '/projects/#causaltrace' | relative_url }}">CausalTrace</a> for <em>Advanced NLP</em>, a study of whether a research agent's citations reflect the sources that actually shaped its answers. More on the <a href="{{ '/projects/' | relative_url }}">projects</a> page.</p>
+    <p>Before CMU, I did two research internships at <a href="https://iitgn.ac.in">IIT Gandhinagar</a>, advised by <a href="https://iitgn.ac.in/faculty/cse/fac-sameer">Dr. Sameer Kulkarni</a> and <a href="https://sites.google.com/view/manishapadala/home">Dr. Manisha Padala</a>, and I earned a B.Tech in Computer Engineering from <a href="https://pdeu.ac.in">Pandit Deendayal Energy University</a>, advised by <a href="https://scholar.google.com/citations?user=1bi7cAMAAAAJ">Dr. Pooja Shah</a> and <a href="https://scholar.google.com/citations?user=EfUpj1kAAAAJ">Dr. Archana Nigam</a>.</p>
+  </div>
+</div>
+
+<div class="wrap">
+  {% include affiliations.html %}
+
+  <section class="block" aria-labelledby="news-h">
+    <h2 class="block-title" id="news-h"><a href="{{ '/news/' | relative_url }}">News</a></h2>
+    {% include news-sheet.html limit=5 %}
+    <p class="more"><a href="{{ '/news/' | relative_url }}">All news{% include icon.html name="forward" %}</a></p>
+  </section>
+
+  <section class="block" aria-labelledby="work-h">
+    <h2 class="block-title" id="work-h"><a href="{{ '/projects/' | relative_url }}">Selected projects</a></h2>
+    {%- assign selected = site.data.projects | where: "selected", true -%}
+    {%- for p in selected -%}{% include project.html p=p %}{%- endfor -%}
+    <p class="more"><a href="{{ '/projects/' | relative_url }}">All projects{% include icon.html name="forward" %}</a></p>
+  </section>
+
+  <section class="block" aria-labelledby="exp-h">
+    <h2 class="block-title" id="exp-h">Experience</h2>
+    {% include timeline.html items=site.data.experience %}
+  </section>
+
+  <section class="block" aria-labelledby="edu-h">
+    <h2 class="block-title" id="edu-h">Education</h2>
+    {% include timeline.html items=site.data.education %}
+  </section>
+
+  <section class="block" id="publications" aria-labelledby="pub-h">
+    <h2 class="block-title" id="pub-h">Publications</h2>
+    {% include publications.html %}
+  </section>
+</div>

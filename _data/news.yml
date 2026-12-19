@@ -1,0 +1,30 @@
+# Newest first. Each entry is one cue on the news sheet.
+# date: YYYY-MM-DD (day is only used for sorting; the site shows month + year)
+# DRAFT: written from resume facts — confirm or edit before publishing.
+- date: 2026-12-15
+  text: >-
+    Finished <a href="/projects/#causaltrace">CausalTrace</a> for Advanced NLP: a counterfactual
+    study of ~18.6K deep-research agent runs, with a Qwen3-4B LoRA model that
+    predicts source influence 24% AUROC better than a text-similarity baseline.
+- date: 2026-12-10
+  text: >-
+    The <a href="/projects/#recommender">movie recommender</a> I built for Machine Learning in Production served 16M+
+    recommendations to 750K+ users at 99.7% availability and ~7 ms p95 latency.
+- date: 2026-08-20
+  text: >-
+    Started the Master of Computational Data Science (MCDS) in the
+    <a href="https://www.lti.cs.cmu.edu/">Language Technologies Institute (LTI)</a> at Carnegie Mellon University.
+- date: 2026-07-31
+  text: >-
+    Wrapped up research at IIT Gandhinagar on reinforcement learning for robust
+    in-context learning: up to 33% better few-shot accuracy under severe label corruption.
+- date: 2026-05-30
+  text: >-
+    Graduated with a B.Tech in Computer Engineering from Pandit Deendayal Energy University.
+- date: 2025-12-01
+  text: >-
+    Two papers published at IEEE ICICN 2025 and IEEE WCONF 2025.
+    See <a href="#publications">publications</a>.
+- date: 2025-05-15
+  text: >-
+    Joined the 5G Use Case Lab at IIT Gandhinagar to work on predictive railway track maintenance.
